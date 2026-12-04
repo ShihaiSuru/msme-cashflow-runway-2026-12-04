@@ -1,0 +1,5 @@
+# No external dependencies — pure Python stdlib
+# For future extensions you may add:
+# pandas
+# openpyxl
+# streamlit
